@@ -22,7 +22,7 @@ Add a short commit message, then click the “Commit” button.  This change sho
 
 Now go back to the Git pane and click the “Push” button to send our changes to GitHub
 
-![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image059.png)
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image030.png)
 
 Oh no – we have an error message that is difficult to read!
 
@@ -33,6 +33,16 @@ The problem has been caused because we have tried to push our changes to GitHub 
 Luckily, there is a simple solution to this, we just need to pull down the changes first – close the “Git Push” dialogue, then click the “Pull” button in the Git pane
 
 ![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image043.png)
+
+If all goes well you should see something like this
+
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image061.png)
+
+We have now pulled the changes from GitHub so we should be ok to push our new changes to GitHub – close the Git Pull dialogue and click the “Push” button in the Git pane.  You should see something like this:
+
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image063.png)
+
+Success!  **The moral here is to get used to pulling down any changes from GitHub before you push your new changes.**  If you are the only person working on a repo you’ll probably get away without doing this but as soon as you are working collaboratively you’ll need to follow this pattern.
 
 
 
