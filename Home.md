@@ -1,4 +1,4 @@
-# GittingStartedWithRStudio
+# Gitting Started With RStudio
 
 This is a guide intended to help beginners get up and running with **Git**/**GitHub** in **RStudio** so it only covers basic topics.  The guide was written using a Windows PC - the same principles should apply to other OSs but the screens might look different.
 
