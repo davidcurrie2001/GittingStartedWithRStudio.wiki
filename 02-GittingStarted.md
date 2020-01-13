@@ -38,12 +38,11 @@ Paste the URL from your GitHub repo into the “Repository URL” field, and the
 
 ![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image011.png)
 
+If all goes well you now have a new project opened which is based on your repo.  You should see 3 files: 
 
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image013.png)
 
+You should also see a Git tab next to your usual Environment and History tabs
 
-
-
-
-
-
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image015.png)
 
