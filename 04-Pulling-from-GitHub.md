@@ -1,3 +1,5 @@
+# Pulling from GitHub
+
 Ok, we have now created a repo, created an RStudio project based on it, made a change, committed the change to Git, and pushed the changed to GitHub.  This allows us to make use of Git for version control and is also allowing us to store and share our code on GitHub which is great.  
 
 If we imagine we are working on a project with other collaborators we now have a one-way street where we can tell them about the changes we have made.  The next step is to create a two way street that will allow us to see the changes that other people have made to a project.  We’ll simulate this by making a small change to the README.md file via the GitHub website and then updating our local copy of the code with that change – this is called **pulling** from GitHub.
@@ -42,5 +44,5 @@ We can now check that our local README.md is showing the correct text:
 
 Success!  We are almost ready to stride into the world of collaborative R programming using GitHub!
 
-![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/gitcycle.png)
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/gitcycle.PNG)
 
