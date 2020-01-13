@@ -18,10 +18,30 @@ This brings us to a new screen which shows the staged files (in this case just t
 
 ![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image020.png)
 
+If you had staged multiple files then you would see them all, and could click on them to show the changes.  At this point you can still tick or untick the “Staged” check-box to add or remove files from this commit.
 
+If we’re happy we can simply click the “Commit” button.
 
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image022.png)
 
+Hopefully the commit will go smoothly and you will see something like this:
 
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image024.png)
 
+Your changes have now been committed to your **local** git version control.  **They have not been pushed to the GitHub repo yet** – you can verify this be visiting your repo on GitHub and noticing that the project file is not present.
 
+To send you changes to the GitHub repo we need to **push** them.  We can do this now by closing the “Git Commit” dialogue box and clicking the “Push” button.
 
+If this is your first push to GitHub, you will be asked to enter your GitHub username and password – these should be cached for subsequent pushes so you won’t need to enter them every time.
+
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image026.png)
+
+If all goes well then you should see something like this – congratulations, you have now committed changes to Git and then pushed them to GitHub.
+
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image028.png)
+
+Close the “Git Push” dialogue box and the “Review Changes” windows to return back to the usual RStudio screen.
+
+You’ll probably want to commit quite regularly when you are working – often when you a reach a small milestone e.g. a new function is working, you have removed a bug in a particular section of code etc.  However, you might not always want to push those committed changes to GitHub immediately, instead you might do that once or twice a day.  You can also push your changes to GitHub from the Git tab – just click on the “Push” button there and any changes that haven’t already been pushed will be.
+
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image030.png)
