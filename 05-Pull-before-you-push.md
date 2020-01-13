@@ -32,7 +32,7 @@ The problem has been caused because we have tried to push our changes to GitHub 
 
 Luckily, there is a simple solution to this, we just need to pull down the changes first – close the “Git Push” dialogue, then click the “Pull” button in the Git pane
 
-![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image061.png)
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/image043.png)
 
 
 
