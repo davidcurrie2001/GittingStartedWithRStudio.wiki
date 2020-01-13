@@ -8,7 +8,7 @@ Git uses **repositories** (“**repos**”) to group files together – a simila
 
 **GitHub** is an online service that stores code pushed to it from Git repos. Repos can be publicly viewable or private.  You can also give different people different access rights to the repo – for example you might want your repo to be publically viewable but only allow the people working on the project to be able to edit its contents.  
 
-GitHub is a particularly useful tool for sharing code and collaborating with other people.  For example the ICES secretariat [https://github.com/ices-eg](https://github.com/ices-eg) and ICES expert groups [https://github.com/ices-eg](https://github.com/ices-eg)  use GitHub to work collaboratively.  The ICES Transparent Assessment Framework (TAF) also makes heavy use of GitHub [https://github.com/ices-taf](https://github.com/ices-taf)
+GitHub is a particularly useful tool for sharing code and collaborating with other people.  For example the ICES secretariat [https://github.com/ices-tools-prod](https://github.com/ices-tools-prod) and ICES expert groups [https://github.com/ices-eg](https://github.com/ices-eg)  use GitHub to work collaboratively.  The ICES Transparent Assessment Framework (TAF) also makes heavy use of GitHub [https://github.com/ices-taf](https://github.com/ices-taf)
 
 **R** is a free software environment for statistical computing and graphics.  **RStudio** is a development environment for R.
 
