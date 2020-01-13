@@ -8,5 +8,7 @@ This guide is intended to help beginners get up and running with Git/GitHub in R
 
 [[Committing and Pushing|03 Committing and Pushing]]
 
+[[Pulling from GitHub|04 Pulling from GitHub]]
+
 
 
