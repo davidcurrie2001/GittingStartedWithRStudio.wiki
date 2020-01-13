@@ -12,6 +12,14 @@ This guide is intended to help beginners get up and running with Git/GitHub in R
 
 [[Pull before you push|05 Pull before you push]]
 
+[[Merge Conflicts|06 Merge Conflicts]]
+
+[[Common Error|07 Common Error]]
+
+[[Be careful with passwords|08 Be careful with passwords]]
+
+[[Further reading|09 Further reading]]
+
 
 
 
