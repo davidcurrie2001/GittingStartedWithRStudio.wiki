@@ -10,5 +10,8 @@ This guide is intended to help beginners get up and running with Git/GitHub in R
 
 [[Pulling from GitHub|04 Pulling from GitHub]]
 
+[[Pull before you push|05 Pull before you push]]
+
+
 
 
