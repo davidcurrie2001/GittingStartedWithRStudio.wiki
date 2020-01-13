@@ -20,6 +20,9 @@ This guide is intended to help beginners get up and running with Git/GitHub in R
 
 [[09 Further reading]]
 
+![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/gitcycle.PNG)
+
+
 
 
 
