@@ -22,6 +22,8 @@ Once you’re happy with the basics and want to know more feel free to head out 
 
 [[09 Further reading]]
 
+[[10 Git from the command line]]
+
 ![](https://github.com/davidcurrie2001/GittingStartedWithRStudio/blob/master/images/gitcycle.PNG)
 
 
