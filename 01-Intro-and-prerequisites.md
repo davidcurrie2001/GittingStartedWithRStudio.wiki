@@ -22,7 +22,7 @@ Download and install R [https://www.r-project.org/](https://www.r-project.org/) 
 
 Download and install the free version of R Studio [https://rstudio.com/products/rstudio/download/](https://rstudio.com/products/rstudio/download/) (if you don’t already have it installed)
 
-We now need to make sure that Git on your local PC knows what your GitHub account name and email address are.  (If you don’t do this you can still use RStudio with GitHub but it will guess at your name and email address, based on your PC’s name.)  To do this open a command line on your PC and run the following commands
+We now need to make sure that Git on your local PC knows what your GitHub account name and email address are.  (If you don’t do this you can still use RStudio with GitHub but it will guess at your name and email address, based on your PC’s name.)  To do this open a command line on your PC ([https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/)) and run the following commands
 
 **git config --global user.name "JohnDoe"**
 
