@@ -2,5 +2,5 @@ Welcome to the **GittingStartedWithRStudio** wiki!
 
 This guide is intended to help beginners get up and running with Git/GitHub in RStudio so it only covers basic topics.  Once you’re happy with the basics and want to know more feel free to head out into the web and look for help – there is plenty of information out there.
 
-[[Introduction and prerequisites|Intro and prerequisites]]
+[[Introduction and prerequisites|01 Intro and prerequisites]]
 
